@@ -1,0 +1,1 @@
+export type NavItemType = { icon: React.ReactNode, label: string }
